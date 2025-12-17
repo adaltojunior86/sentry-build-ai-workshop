@@ -314,4 +314,6 @@ This is a workshop project designed for learning. Feel free to experiment with:
 
 ---
 
+Test gitconfig
+
 **Happy Debugging! 🐛🔍** 
